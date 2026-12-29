@@ -206,8 +206,8 @@ en época de exámenes.
 **Lema:** "Aprobar con el menor desperdicio de tiempo."
 
 **Cómo se comunica la estrategia.** El gancho es "lo que más se toma", siempre con el
-dato al lado: "este tema cayó en 9 de las últimas 12 mesas". Nombre de la vista:
-**Radar de la mesa**. No se usa "predecir" ni "el final que te van a tomar": el sistema
+dato al lado: "este tema cayó en 9 de las últimas 12 mesas". La vista se llama así,
+**Lo que más se toma**. No se usa "predecir" ni "el final que te van a tomar": el sistema
 muestra frecuencias históricas, no adivina exámenes.
 
 **Qué queda en el workspace privado y no se comparte:**
